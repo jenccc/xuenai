@@ -33,8 +33,8 @@ var index_config_base_default = {
   uc: {
     enable: true,
     prefix: "UC",
-    cookie: "",
-    token: ""
+    cookie: "_UP_28A_52_=381;_UP_BT_=;_UP_F7E_8D_=jJgj7wq%2F4BN6gl2XIhrsNSodQaM9r0Uc2%2B7BTFEhwSvWbSP4GRnaxevAoGcqsDT0pUabsqu97KRD8CizlW8ST3INEc0DyOipgbVemTID4d%2FJfd6YLm4Bw0KoWmdkn3NKr%2FkWp7W34NZlhgFKUTD%2BEalz%2B%2FFr7vwn75FlhnOTYQk1e9bRjiBoAwUd%2Fruv44%2BOrN7wXY2B441Wg29%2B%2FyJbA3Y5ITnJa4IqamAG646kaPWLlBPf7OXKw98ujhYsSck6JTVVm7gO3BGgCDcnfp1L1qPWb0%2FbTg1B01%2Fk3KjeV23DpNa2tyDTIl25xBVsf5PnIzpNDTJJZDzyYXIyGPZWi5D74Uoz7S0vWCBj3dUmoP7hNwgo8m3Qwsbj0nAXj%2BUprEi%2BTsIs1VNk8b4xfJVHQaPGhuStcBnd4gxMTtHJmu4%3D;_UP_6D1_64_=069;_UP_A4A_11_=wb9cc12ee5a54df292bbd234fcdb3ae9;_UP_D_=pc;ctoken=BIoMD97F2fOyNLRmIjlF5j9q;__pus=0498620756a49456f590af0e0fad87cdAARh2kvsaxtmToYordeNRHVfPfy1TJ2ABDDx0kex+CccU8+wa4/eTPbG8PxmeixE2bITXMhSrGpukgD/4SZP9bf0;__kp=60ec2ca0-7984-11f0-af06-d5b6a1e4bdd0;__kps=AAQCLvhYZxQLNYt8W9ZCQ21v;__ktd=Qvkow5onlkM2VwvgnLdgaA==;__uid=AAQCLvhYZxQLNYt8W9ZCQ21v;UDRIVE_TRANSFER_SESS=9CyxWfnrEDQLl6LGHhSIdCXQdvo8FlfTeGzuK8mNdR1GRsjzoWFlqVym91CRj9hY1WwnD64RfiYShgBeqqKNRQThpBKD1NocIP45xlVP7ZaF6VPGtciLm8fx6yO5DiRWxLlgUfqGNYKMQNBkjKyatv3EZ_rZVrXnHL1mGHK3pX6vAO7t9FpBz0536tioxL2Y;__puus=be5a1ca2563880523745f464ac91c67aAAR67KRQfdK3Cmm1W+oyLfFexIdmkaqp4kRjIlw6mP+vnuZZln4PII6CCi29qITyZX56DSQtrouZLJtPOjOkXhjWVPEW/DRsbOqFh66UtfICfTxz+I3T+SdSajrWkzaW8KdOQUWTOcaEehWasU8tQip2PbFcDEzLDWrN1Er+sY0a9lmVTM/UuT95ykbVHeX0NdMHOU/XfoxktagnucK5Igj8;" ,
+    token: "eyJhbGciOiJIUzI1NiIsIlR5cGUiOiJKd3QiLCJ0eXAiOiJKV1QifQ.eyJvcGVuSWQiOiJiY2MyZjcwZjViY2M0MTE1OTUzZDRiMzJiYjA2OWNiYyIsImV4cCI6MTc0Mjc4MTUwMSwidG9rZW4iOiJlM2M0Y2Q3MjY0NzM0ZWU3ODBhMzMyNTViNWQyMTkyNCJ9.KM_YVV7F6-mhijqnNL_IZJO0wwRckyfKGHHnD-7l2Uc"
   },
   yd: {
     enable: true,
@@ -54,7 +54,7 @@ var index_config_base_default = {
   quark: {
     enable: true,
     prefix: "Quark",
-    cookie: ""
+    cookie: "_UP_F7E_8D_=VUULg10jLaTc5GNBCCH7q0PwKLOVbxJPcg0RzQPI6Knpe%2FVlExDLvwWk3%2BqxkwVyhdZ%2Bc09AyraclvYdENl26pP6NZpJjHSFAga2josF9WI5KqmBMZjstSyxXmZd2p0oVFkfbqd%2FhVgvoTAF3R%2Fc8RFHs%2BQ%2FpshPrgvAKVxvsq4i6PDzvwNnqu7rSXFm5RjbW1%2FmvBLvMwKTOk2wEvbokFCfwAd1vIZUBRGSYXcmrS6sE%2BlICX7X3bnSe%2BfKM3Zv2UZosU2CPO%2B1Iq86JO9nn46%2Fqp%2Bgjh9QLWLgv9f2Io3M9Avj7083x7YUB1WQ7vilr8W58Q%2B8dF%2F5NYnDCuCRKgZGr%2FUOk3sLe1kCgrk%2By8w80vdxOCQMN6P6GbeZVhMFSjr6E2PYGvGzVjEvMmznaYgK6I8jY9WVzigJOC%2BMHN%2BzVjEvMmznaZXRA%2FkTlwOLBTMqB7aZ91np%2B2IQpk63KWzaL7EpoajxeN5%2FTNSk2xc%3D; _UP_A4A_11_=wb9c71515d8c4735bd9f1566ffd88e0e; _UP_D_=pc; __pus=f374e7d7abf81cfec7cdcb3bd46aa038AASfTfFegNfjOED5oPLHKX93XVviR5rzKDX34tOpnycEG2eX+t8Jo6M4FuIOTrMKENexlSCwIEFCsrQlYB8BgwUj; __kp=3c9321f0-0275-11f0-b395-e3b2746af9c9; __kps=AAQtsm86ZWbPvwTZ2f2ih1Sc; __ktd=CRftcSxIFnwW1zTNaeG8gw==; __uid=AAQtsm86ZWbPvwTZ2f2ih1Sc; __puus=e065947b6df1bbb3b9f6e68793591c11AAR45Sglcir6CShbwPNa7Ic8x0szaB8KPb8raQe9EL0as5qrZKt1tZk66D9Z2fousaE+6cg+mtUGKM39jkjbdThIFjUmRf5v9gc7tpnqOYbefhdGO+KuV5Uogk3MjchiEgruC2XKQ1lhWEzJWV5afkMLxlQJeSeM7MtUczq+FzNESE3fnCNYIgOC/bAavo49HoNTu2q6o7tyFqJrw9sug/oe; ctoken=L3q0-VqJimJ88zzzhnT0r-gx; b-user-id=9a79b56b-3357-5393-3425-69f011652758; __wpkreporterwid_=20c17f0e-dfb0-42dc-b60f-15a7a0c95a3d; grey-id=b4cb9a4e-9381-c126-11d9-d271a9d5d343; grey-id.sig=Gy4k7xVWUMKCvKepybpqeN4kBv8tyluWYGnYGAyUcLE; isQuark=true; isQuark.sig=hUgqObykqFom5Y09bll94T1sS9abT1X-4Df_lzgl8nM; web-grey-id=ca93113b-f6df-a02d-6723-0a544cc3346d; web-grey-id.sig=3YS0Ch1Gn2NUJrdcSWN6CHvWVUY7JqK36go2ZRP1lGI; __itrace_wid=2eb01e59-4ce1-488a-2355-600608c904d9"
   },
   y115: {
     enable: true,
@@ -64,8 +64,8 @@ var index_config_base_default = {
   pan123: {
     enable: true,
     prefix: "123",
-    username: "",
-    password: ""
+    username: "17169948265",
+    password: "Jen0912528265"
   },
   //网站
   age: {
